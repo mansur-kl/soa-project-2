@@ -5,7 +5,7 @@ import {
   MapPin,
   ShieldCheck,
   Clock3,
-  CarFront,
+  Car,
   Menu,
   Zap,
   Star
@@ -21,7 +21,7 @@ export default function Landing() {
       <nav className="max-w-7xl mx-auto px-6 py-6 flex items-center justify-between">
         <div className="flex items-center gap-3">
           <div className="w-11 h-11 bg-teal-400 rounded-xl flex items-center justify-center text-[#07111b]">
-            <CarFront size={28} />
+            <Car size={28} />
           </div>
           <h1 className="text-2xl font-bold tracking-tight">
             Urban<span className="text-teal-400">Glide</span>
@@ -168,7 +168,7 @@ export default function Landing() {
 
                 {/* Driver */}
                 <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 bg-teal-400 rounded-xl p-3 text-[#07111b] shadow-lg shadow-teal-400/30">
-                  <CarFront size={28} />
+                  <Car size={28} />
                 </div>
               </div>
 
@@ -233,7 +233,7 @@ export default function Landing() {
 
             <div className="bg-[#111e2b] border border-white/5 rounded-2xl p-7 hover:border-teal-400/30 transition">
               <div className="w-14 h-14 bg-teal-400/10 rounded-xl flex items-center justify-center text-teal-400 mb-6">
-                <CarFront size={28} />
+                <Car size={28} />
               </div>
               <h3 className="text-xl font-bold mb-3">Ride Choices</h3>
               <p className="text-gray-400 leading-relaxed">
@@ -298,7 +298,7 @@ export default function Landing() {
         <footer className="mt-20 border-t border-white/10 py-10 flex flex-col md:flex-row items-center justify-between gap-5">
           <div className="flex items-center gap-3">
             <div className="w-9 h-9 bg-teal-400 rounded-lg flex items-center justify-center text-[#07111b]">
-              <CarFront size={22} />
+              <Car size={22} />
             </div>
             <span className="font-bold text-xl">
               Urban<span className="text-teal-400">Glide</span>
